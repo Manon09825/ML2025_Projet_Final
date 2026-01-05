@@ -20,6 +20,6 @@ et al., 2009) and (Forest et al., 2009).
 
 ## Dans ce dépôt
 Dans ce dépôt se trouve:
-- un article style ACL qui décrit la tâche, les procédés utilisés et les résultats (ainsi que des conclusions et pistes d'amélioration)
-- un notebook ipynb contenant le code utilisé pour réaliser la tâche
-- les données utilisées pour la tâche
+- un [article](https://github.com/Manon09825/ML2025_Projet_Final/blob/main/ML2025_projet_final_MOULIN_Nanterre.pdf) qui décrit la tâche, les procédés utilisés et les résultats (ainsi que des conclusions et pistes d'amélioration)
+- un [notebook](https://github.com/Manon09825/ML2025_Projet_Final/blob/main/ML2025_projet_final_MOULIN_Nanterre.ipynb) contenant le code utilisé pour réaliser la tâche
+- les [données](https://github.com/Manon09825/ML2025_Projet_Final/tree/main/deft09) utilisées pour la tâche
